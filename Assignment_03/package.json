@@ -1,0 +1,9 @@
+{
+  "name": "static-file-custom-header-server",
+  "version": "1.0.0",
+  "description": "Node.js HTTP server with text, HTML, JSON responses and custom headers",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
